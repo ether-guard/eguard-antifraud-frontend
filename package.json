@@ -1,0 +1,25 @@
+{
+  "name": "frontend",
+  "version": "1.0.0",
+  "scripts": {
+    "lint": "eslint **/**/*.{js,mjs} --fix",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "rollup -c"
+  },
+  "keywords": [],
+  "author": "@ether-guard",
+  "license": "ISC",
+  "description": "The fraud killer for e-commerce platforms",
+  "devDependencies": {
+    "eslint": "^9.32.0",
+    "globals": "^16.3.0",
+    "rollup": "^2.79.2"
+  },
+  "dependencies": {
+    "@dotenvx/dotenvx": "^1.48.4",
+    "@rollup/plugin-commonjs": "^28.0.6",
+    "@rollup/plugin-node-resolve": "^16.0.1",
+    "@rollup/plugin-terser": "^0.4.4",
+    "dotenv": "^17.2.1"
+  }
+}
